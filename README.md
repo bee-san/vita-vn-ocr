@@ -1,6 +1,6 @@
 # vita-vn-ocr
 
-[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://characterdictionary.tokyo/discord)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/charts/vocr-vs-lens-dark.svg">
